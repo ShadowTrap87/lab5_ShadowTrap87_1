@@ -15,3 +15,7 @@ while play_again == "yes":
     die1 = random.randint (1, 6)
     die2 = random.randint (1, 6)
     total = die1 + die2
+
+    print ("Dice one is: ",die1)
+    print ("Dice two is: ",die2)
+    print ("The total is: ",total)

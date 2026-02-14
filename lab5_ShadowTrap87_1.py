@@ -12,4 +12,6 @@ import random
 play_again = "yes"
 
 while play_again == "yes":
-    
+    die1 = random.randint (1, 6)
+    die2 = random.randint (1, 6)
+    total = die1 + die2

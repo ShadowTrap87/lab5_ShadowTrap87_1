@@ -8,3 +8,5 @@ Date: 02/14/26
 """
 import random
 
+play_again = "yes"
+

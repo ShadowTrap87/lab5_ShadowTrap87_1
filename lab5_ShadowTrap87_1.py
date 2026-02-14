@@ -19,3 +19,6 @@ while play_again == "yes":
     print ("Dice one is: ",die1)
     print ("Dice two is: ",die2)
     print ("The total is: ",total)
+
+    dice_roll = (die1, die2)
+    

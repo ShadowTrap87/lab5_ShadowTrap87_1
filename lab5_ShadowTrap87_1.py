@@ -50,3 +50,5 @@ while play_again == "yes":
         print ("Boxcars")
     else:
         print ("")
+
+    play_again = input("\nDo you want to roll again? (yes/no): ")

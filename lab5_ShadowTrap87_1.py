@@ -52,3 +52,5 @@ while play_again == "yes":
         print ("")
 
     play_again = input("\nDo you want to roll again? (yes/no): ")
+
+print ("Thanks for Playing")
